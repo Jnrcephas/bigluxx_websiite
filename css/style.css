@@ -98,6 +98,47 @@ textarea:focus {
   border-color: #DE3939;
 }
 
+/* EXPLORE BUTTON */
+  .explore-btn-wrap {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .btn-explore {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 52px;
+    padding: 0 40px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #fff;
+    background: #DE3939;
+    border: 1px solid #DE3939;
+    text-decoration: none;
+    transition: all 0.25s ease-in-out;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-explore:hover {
+    background: transparent;
+    color: #DE3939;
+    text-decoration: none;
+  }
+
+  /* Mobile responsive */
+  @media only screen and (max-width: 767px) {
+    .btn-explore {
+      height: 46px;
+      padding: 0 28px;
+      font-size: 12px;
+    }
+  }
+
 button[type=submit] {
   height: 58px;
   display: -ms-flexbox;

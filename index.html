@@ -43,69 +43,6 @@
 <link rel="stylesheet" href="css/style.css">
 
 <style>
-  /* AUTH BUTTONS IN NAVBAR */
-  .navbar .auth-buttons {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-left: 20px;
-  }
-
-  .navbar .auth-buttons .btn-login {
-    display: inline-flex;
-    align-items: center;
-    height: 38px;
-    padding: 0 20px;
-    font-size: 13px;
-    font-weight: 600;
-    text-transform: uppercase;
-    color: #282828;
-    border: 1px solid #282828;
-    text-decoration: none;
-    letter-spacing: 0.5px;
-    transition: all 0.25s ease-in-out;
-    background: transparent;
-  }
-
-  .navbar .auth-buttons .btn-login:hover {
-    background: #282828;
-    color: #fff;
-    text-decoration: none;
-  }
-
-  .navbar .auth-buttons .btn-signup {
-    display: inline-flex;
-    align-items: center;
-    height: 38px;
-    padding: 0 20px;
-    font-size: 13px;
-    font-weight: 600;
-    text-transform: uppercase;
-    color: #fff;
-    border: 1px solid #DE3939;
-    background: #DE3939;
-    text-decoration: none;
-    letter-spacing: 0.5px;
-    transition: all 0.25s ease-in-out;
-  }
-
-  .navbar .auth-buttons .btn-signup:hover {
-    background: transparent;
-    color: #DE3939;
-    text-decoration: none;
-  }
-
-  /* Light navbar state (when nav menu is open) */
-  .navbar.light .auth-buttons .btn-login {
-    color: #fff;
-    border-color: #fff;
-  }
-
-  .navbar.light .auth-buttons .btn-login:hover {
-    background: #fff;
-    color: #282828;
-  }
-
   /* AWARD ICONS (SVG inline icons) */
   .our-awards ul li .award-icon {
     width: 100%;
@@ -131,55 +68,41 @@
     stroke-linejoin: round;
   }
 
-  /* Auth button label text — hidden on mobile, visible on desktop */
-  .navbar .auth-buttons .btn-label {
-    display: inline;
+  /* EXPLORE BUTTON */
+  .explore-btn-wrap {
+    margin-top: 35px;
+    display: flex;
+    justify-content: center;
   }
 
-  /* Auth button SVG icons — hidden on desktop, visible on mobile */
-  .navbar .auth-buttons .btn-icon {
-    display: none;
-    width: 16px;
-    height: 16px;
-    stroke: currentColor;
-    fill: none;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    flex-shrink: 0;
+  .btn-explore {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 52px;
+    padding: 0 40px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #fff;
+    background: #DE3939;
+    border: 1px solid #DE3939;
+    text-decoration: none;
+    transition: all 0.25s ease-in-out;
   }
 
-  /* Tablet: slightly smaller but still show text */
-  @media only screen and (max-width: 991px) {
-    .navbar .auth-buttons {
-      margin-left: 10px;
-      gap: 8px;
-    }
-    .navbar .auth-buttons .btn-login,
-    .navbar .auth-buttons .btn-signup {
-      padding: 0 14px;
-      font-size: 12px;
-    }
+  .btn-explore:hover {
+    background: transparent;
+    color: #DE3939;
+    text-decoration: none;
   }
 
-  /* Mobile: icon-only buttons — compact square */
   @media only screen and (max-width: 767px) {
-    .navbar .auth-buttons {
-      gap: 6px;
-      margin-left: 6px;
-    }
-    .navbar .auth-buttons .btn-login,
-    .navbar .auth-buttons .btn-signup {
-      width: 36px;
-      height: 36px;
-      padding: 0;
-      justify-content: center;
-    }
-    .navbar .auth-buttons .btn-label {
-      display: none;
-    }
-    .navbar .auth-buttons .btn-icon {
-      display: block;
+    .btn-explore {
+      height: 46px;
+      padding: 0 28px;
+      font-size: 12px;
     }
   }
 </style>
@@ -212,7 +135,7 @@
 	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d325518.68780316407!2d30.252511957059642!3d50.4016990487754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf4ee15a4505%3A0x764931d2170146fe!2z0JrQuNGX0LIsIDAyMDAw!5e0!3m2!1suk!2sua!4v1552081224273" width="600" height="450" style="border:0" allowfullscreen></iframe>
 	</div>
 	<!-- end map -->
-		<figure><img src="images/office01.jpg" alt="Bigluxx Office">
+		<figure><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&q=80" alt="Bigluxx Office">
 		<a href="#map" data-fancybox><img src="images/icon-map-marker.svg" alt="Location"></a>
 		</figure>
 	</div>
@@ -255,21 +178,6 @@
     </div>
     <!-- end main-menu -->
 
-    <!-- AUTH BUTTONS -->
-    <div class="auth-buttons">
-      <a href="#" class="btn-login">
-        <!-- Person icon (mobile) -->
-        <svg class="btn-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-        <span class="btn-label">Log In</span>
-      </a>
-      <a href="#" class="btn-signup">
-        <!-- Plus-person icon (mobile) -->
-        <svg class="btn-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
-        <span class="btn-label">Sign Up</span>
-      </a>
-    </div>
-    <!-- end auth-buttons -->
-
     <div class="hamburger-menu" id="hamburger-menu">
       <div class="burger">
         <svg id="burger-svg" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
@@ -289,10 +197,14 @@
 	  <!-- end inner -->
   </nav>
   <!-- end navbar -->
+
   <div class="headlines">
     <div class="container">
       <h1>Your Glow Plug Dey Here.</h1>
       <p>Hair, nails, makeup, barbershop, spa — everything beauty for one place..</p>
+      <div class="explore-btn-wrap">
+        <a href="#works" class="btn-explore nav-scroll">Explore</a>
+      </div>
     </div>
     <!-- end container --> 
   </div>
@@ -302,9 +214,10 @@
 <section class="slider" id="slider">
   <div class="swiper-container"> 
     <div class="swiper-wrapper"> 
-      <div class="swiper-slide" data-background="images/slide01.jpg">
+
+      <!-- Slide 1: Black woman getting hair done in a salon -->
+      <div class="swiper-slide" data-background="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=1600&q=80">
         <div class="slide-inner">
-        <figure><img src="images/client01.png" alt="Beauty Discovery"></figure>
         	<h2>Discover & Book Trusted Beauty Professionals Near You</h2>
         	<div class="link">
         	<a href="#works" class="nav-scroll">EXPLORE SERVICES</a>
@@ -314,9 +227,10 @@
         <!-- end slide-inner -->
       </div>
       <!-- end swiper-slide -->
-      <div class="swiper-slide" data-background="images/slide02.jpg">
+
+      <!-- Slide 2: African student learning beauty skills -->
+      <div class="swiper-slide" data-background="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=1600&q=80">
         <div class="slide-inner">
-        <figure><img src="images/client02.png" alt="Beauty Education"></figure>
         	<h2>Learn Beauty Skills from Top Professionals Online</h2>
         	<div class="link">
         	<a href="#featured-services" class="nav-scroll">BROWSE COURSES</a>
@@ -326,9 +240,10 @@
         <!-- end slide-inner -->
       </div>
       <!-- end swiper-slide -->
-      <div class="swiper-slide" data-background="images/slide03.jpg">
+
+      <!-- Slide 3: Modern beauty tech / AI try-on vibe -->
+      <div class="swiper-slide" data-background="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1600&q=80">
         <div class="slide-inner">
-        <figure><img src="images/client03.png" alt="AI Beauty"></figure>
         	<h2>Try Hairstyles & Looks Virtually with AI Technology</h2>
         	<div class="link">
         	<a href="#featured-services" class="nav-scroll">TRY AI FEATURES</a>
@@ -338,6 +253,7 @@
         <!-- end slide-inner -->
       </div>
       <!-- end swiper-slide -->
+
     </div>
     <!-- end swiper-wrapper -->
     <div class="swiper-pagination"></div>
@@ -360,46 +276,75 @@
           </div>
         <!-- end titles --> 
       </li>
+
+      <!-- W1: Beauty Booking — Black woman at salon reception / booking -->
       <li>
         <div class="project-box">
-          <figure class="project-image reveal-effect masker wow"> <a href="images/w1.png" data-fancybox><img src="images/w1.png" alt="Beauty Booking"></a> </figure>
+          <figure class="project-image reveal-effect masker wow">
+            <a href="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=1200&q=80" data-fancybox>
+              <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=800&q=80" alt="Beauty Booking">
+            </a>
+          </figure>
           <div class="project-content">
-            <h3><a href="images/w1.png" data-fancybox>Beauty Discovery & Booking</a></h3>
-            <small>Find & Book — Professionals</small> </div>
+            <h3><a href="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=1200&q=80" data-fancybox>Beauty Discovery & Booking</a></h3>
+            <small>Find & Book — Professionals</small>
+          </div>
           <!-- end project-content --> 
         </div>
         <!-- end project-box --> 
       </li>
+
+      <!-- W2: Beauty Education — African student studying beauty/makeup -->
       <li>
         <div class="project-box">
-          <figure class="project-image reveal-effect masker wow"> <a href="images/w2.png" data-fancybox><img src="images/w2.png" alt="Beauty Learning"></a> </figure>
+          <figure class="project-image reveal-effect masker wow">
+            <a href="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=1200&q=80" data-fancybox>
+              <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=800&q=80" alt="Beauty Learning">
+            </a>
+          </figure>
           <div class="project-content">
-            <h3><a href="images/w2.png" data-fancybox>Online Beauty Learning Marketplace</a></h3>
-            <small>Upload Courses to Earn Money | Learn from Experts</small> </div>
+            <h3><a href="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=1200&q=80" data-fancybox>Online Beauty Learning Marketplace</a></h3>
+            <small>Upload Courses to Earn Money | Learn from Experts</small>
+          </div>
           <!-- end project-content --> 
         </div>
         <!-- end project-box --> 
       </li>
+
+      <!-- W3: Beauty Jobs — Professional Black female stylist at work -->
       <li>
         <div class="project-box">
-          <figure class="project-image reveal-effect masker wow"> <a href="images/W3.png" data-fancybox><img src="images/W3.png" alt="Beauty Jobs"></a> </figure>
+          <figure class="project-image reveal-effect masker wow">
+            <a href="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1200&q=80" data-fancybox>
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&q=80" alt="Beauty Jobs">
+            </a>
+          </figure>
           <div class="project-content">
-            <h3><a href="images/W3.png" data-fancybox>Beauty Job & Vacancy Marketplace</a></h3>
-            <small>Hiring — Careers</small> </div>
+            <h3><a href="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1200&q=80" data-fancybox>Beauty Job & Vacancy Marketplace</a></h3>
+            <small>Hiring — Careers</small>
+          </div>
           <!-- end project-content --> 
         </div>
         <!-- end project-box --> 
       </li>
+
+      <!-- W4: AI Beauty — Woman looking at phone / digital beauty tech -->
       <li>
         <div class="project-box">
-          <figure class="project-image reveal-effect masker wow"> <a href="images/w4.png" data-fancybox><img src="images/w4.png" alt="AI Beauty Experience"> </a></figure>
+          <figure class="project-image reveal-effect masker wow">
+            <a href="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=1200&q=80" data-fancybox>
+              <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=800&q=80" alt="AI Beauty Experience">
+            </a>
+          </figure>
           <div class="project-content">
-            <h3><a href="images/w4.png" data-fancybox>AI-Powered Beauty Experience</a></h3>
-            <small>Virtual Try-On — Technology</small> </div>
+            <h3><a href="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=1200&q=80" data-fancybox>AI-Powered Beauty Experience</a></h3>
+            <small>Virtual Try-On — Technology</small>
+          </div>
           <!-- end project-content --> 
         </div>
         <!-- end project-box --> 
       </li>
+
     </ul>
   </div>
   <!-- end container --> 
@@ -504,8 +449,8 @@
 	</div>
   
 </section>
-
 <!-- end recent-news -->
+
 <section class="our-awards" id="our-awards">
   <div class="container">
     <div class="titles">
@@ -517,7 +462,6 @@
       <!-- Beauty Pros Registered -->
       <li class="wow fadeInUp" data-wow-delay="0s">
         <div class="award-icon">
-          <!-- Scissors / Stylist icon -->
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <circle cx="6" cy="6" r="3"/>
             <circle cx="6" cy="18" r="3"/>
@@ -532,7 +476,6 @@
       <!-- Online Courses Available -->
       <li class="wow fadeInUp" data-wow-delay="0.05s">
         <div class="award-icon">
-          <!-- Graduation cap / courses icon -->
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/>
             <path d="M6 12v5c3 3 9 3 12 0v-5"/>
@@ -544,7 +487,6 @@
       <!-- Cities Covered -->
       <li class="wow fadeInUp" data-wow-delay="0.10s">
         <div class="award-icon">
-          <!-- Map pin / location icon -->
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
             <circle cx="12" cy="10" r="3"/>
@@ -556,7 +498,6 @@
       <!-- Job Listings Posted -->
       <li class="wow fadeInUp" data-wow-delay="0.15s">
         <div class="award-icon">
-          <!-- Briefcase / jobs icon -->
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
             <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
@@ -568,7 +509,6 @@
       <!-- Happy Customers -->
       <li class="wow fadeInUp" data-wow-delay="0.20s">
         <div class="award-icon">
-          <!-- Smile / happy customer icon -->
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
             <circle cx="12" cy="12" r="10"/>
             <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
@@ -676,18 +616,13 @@
 
 <script>
   // SMOOTH SCROLL FOR ONE-PAGER NAV LINKS
-  // Intercepts clicks on .nav-scroll links and smoothly scrolls to the target section
-  // This overrides the page-transition logic in scripts.js for internal anchor links
   $(document).ready(function () {
-    // Close mobile nav and scroll to section
     $(document).on('click', 'a.nav-scroll', function (e) {
       var href = $(this).attr('href');
       if (href && href.indexOf('#') === 0 && $(href).length) {
         e.preventDefault();
         e.stopPropagation();
 
-        // Close navigation menu if open
-        var $burger = $('.burger');
         var isNavOpen = $('body').hasClass('overflow');
         if (isNavOpen) {
           $('body').removeClass('overflow');
@@ -695,7 +630,6 @@
           $('.navbar').removeClass('light');
         }
 
-        // Smooth scroll
         var offset = $(href).offset().top;
         $('html, body').animate({ scrollTop: offset }, 800, 'swing');
       }
